@@ -1,0 +1,8 @@
+{
+  "num_envs": 4096,
+  "max_iters": 200,
+  "seed": 1,
+  "reward_component": "robot_target_qpos",
+  "reward_value": 30.0,
+  "hypothesis": null
+}

@@ -1,0 +1,8 @@
+{
+  "num_envs": 4096,
+  "max_iters": 100,
+  "seed": 1,
+  "reward_component": null,
+  "reward_value": null,
+  "hypothesis": null
+}

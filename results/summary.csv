@@ -1,0 +1,7 @@
+run,iterations,seconds,train_reward,eval_reward,grasps,successes,sr,distance_cm,approach_first50,checkpoint
+baseline_short,200,1012,678.45,694.16,0,0,0.0,36.8,0.4852,logs/baseline_short/model_199.pt
+scale_100,100,579,571.59,629.51,0,0,0.0,36.83,0.5015,logs/scale_100/model_99.pt
+box_target_retry,200,1008,656.65,415.96,0,0,0.0,36.41,0.5139,logs/box_target_retry/model_199.pt
+qpos_strong,200,896,4501.68,106.62,0,0,0.0,36.8,0.0661,logs/qpos_strong/model_199.pt
+gripper_box_8,200,1014,1105.64,617.31,0,0,0.0,34.08,0.5185,logs/gripper_box_8/model_199.pt
+baseline_500,500,2465,1098.65,1295.87,10,7,0.7,4.28,0.4852,logs/baseline_500/model_499.pt

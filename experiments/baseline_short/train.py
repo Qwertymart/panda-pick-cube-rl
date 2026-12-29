@@ -1,6 +1,5 @@
 """Встроенные config.py + train.py для Colab (без внешнего репозитория)."""
 
-import argparse
 import json
 import os
 import time
@@ -17,20 +16,10 @@ jax.config.update("jax_default_matmul_precision", "highest")
 
 # --- Параметры запуска (аналог аргументов CLI из train.py) ---
 NUM_ENVS = 4096
-RUNS = {
-    'baseline_short': (200, None, None),
-    'scale_100': (100, None, None),
-    'box_target_retry': (200, 'box_target', 40.0),
-    'qpos_strong': (200, 'robot_target_qpos', 30.0),
-    'gripper_box_8': (200, 'gripper_box', 8.0),
-}
-parser = argparse.ArgumentParser()
-parser.add_argument('experiment', choices=RUNS)
-EXP_NAME = parser.parse_args().experiment
-MAX_ITERS, component, weight = RUNS[EXP_NAME]
+MAX_ITERS = 200
 SAVE_INTERVAL = 50
 SEED = 1
-
+EXP_NAME = 'baseline_short'
 RESUME = None  # путь к чекпоинту или None
 DEVICE = "cuda:0"
 
@@ -103,8 +92,6 @@ print(f"Лог/чекпоинты:    {log_dir}")
 print()
 
 env_cfg = registry.get_default_config(ENV_NAME)
-if component:
-    env_cfg.reward_config.scales[component] = weight
 raw_env = registry.load(ENV_NAME, config=env_cfg)
 
 brax_env = wrapper_torch.RSLRLBraxWrapper(

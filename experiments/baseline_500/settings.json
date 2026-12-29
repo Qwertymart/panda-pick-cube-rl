@@ -1,0 +1,9 @@
+{
+  "num_envs": 4096,
+  "seed": 1,
+  "max_iters": 300,
+  "reward_component": null,
+  "reward_value": null,
+  "resume": "logs/baseline_short/model_199.pt",
+  "source": "Reconstructed from run configuration and training output"
+}

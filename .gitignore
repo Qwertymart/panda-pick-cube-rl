@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+replay/
+evaluations/
+.DS_Store
+*.mp4
+*.zip
+*.pdf
+*.tex
+*.aux
+*.toc
+*.synctex.gz
+report.py

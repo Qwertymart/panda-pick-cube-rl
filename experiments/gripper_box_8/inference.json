@@ -1,0 +1,79 @@
+{
+  "checkpoint": "logs/gripper_box_8/model_199.pt",
+  "episodes": [
+    {
+      "episode": 1,
+      "reward": 682.1676518917084,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.26006710355411405
+    },
+    {
+      "episode": 2,
+      "reward": 600.2595992684364,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3795200928432854
+    },
+    {
+      "episode": 3,
+      "reward": 588.0898048877716,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.33815504708665745
+    },
+    {
+      "episode": 4,
+      "reward": 627.9401767849922,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.32668405727292604
+    },
+    {
+      "episode": 5,
+      "reward": 591.8595308661461,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3684233491113691
+    },
+    {
+      "episode": 6,
+      "reward": 667.3986876010895,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.27997044855194403
+    },
+    {
+      "episode": 7,
+      "reward": 613.6543317437172,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.30815982036818884
+    },
+    {
+      "episode": 8,
+      "reward": 591.1738985776901,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.41211631156081274
+    },
+    {
+      "episode": 9,
+      "reward": 599.088599383831,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3872968655846695
+    },
+    {
+      "episode": 10,
+      "reward": 611.5162207484245,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.34712164491180936
+    }
+  ],
+  "successes": 0,
+  "grasps": 0,
+  "threshold_m": 0.05,
+  "seed_start": 42
+}

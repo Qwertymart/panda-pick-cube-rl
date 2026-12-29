@@ -1,0 +1,80 @@
+[
+  {
+    "run": "baseline_short",
+    "iterations": 200,
+    "seconds": 1012,
+    "train_reward": 678.45,
+    "eval_reward": 694.16,
+    "grasps": 0,
+    "successes": 0,
+    "sr": 0.0,
+    "distance_cm": 36.8,
+    "approach_first50": 0.4852,
+    "checkpoint": "logs/baseline_short/model_199.pt"
+  },
+  {
+    "run": "scale_100",
+    "iterations": 100,
+    "seconds": 579,
+    "train_reward": 571.59,
+    "eval_reward": 629.51,
+    "grasps": 0,
+    "successes": 0,
+    "sr": 0.0,
+    "distance_cm": 36.83,
+    "approach_first50": 0.5015,
+    "checkpoint": "logs/scale_100/model_99.pt"
+  },
+  {
+    "run": "box_target_retry",
+    "iterations": 200,
+    "seconds": 1008,
+    "train_reward": 656.65,
+    "eval_reward": 415.96,
+    "grasps": 0,
+    "successes": 0,
+    "sr": 0.0,
+    "distance_cm": 36.41,
+    "approach_first50": 0.5139,
+    "checkpoint": "logs/box_target_retry/model_199.pt"
+  },
+  {
+    "run": "qpos_strong",
+    "iterations": 200,
+    "seconds": 896,
+    "train_reward": 4501.68,
+    "eval_reward": 106.62,
+    "grasps": 0,
+    "successes": 0,
+    "sr": 0.0,
+    "distance_cm": 36.8,
+    "approach_first50": 0.0661,
+    "checkpoint": "logs/qpos_strong/model_199.pt"
+  },
+  {
+    "run": "gripper_box_8",
+    "iterations": 200,
+    "seconds": 1014,
+    "train_reward": 1105.64,
+    "eval_reward": 617.31,
+    "grasps": 0,
+    "successes": 0,
+    "sr": 0.0,
+    "distance_cm": 34.08,
+    "approach_first50": 0.5185,
+    "checkpoint": "logs/gripper_box_8/model_199.pt"
+  },
+  {
+    "run": "baseline_500",
+    "iterations": 500,
+    "seconds": 2465,
+    "train_reward": 1098.65,
+    "eval_reward": 1295.87,
+    "grasps": 10,
+    "successes": 7,
+    "sr": 0.7,
+    "distance_cm": 4.28,
+    "approach_first50": 0.4852,
+    "checkpoint": "logs/baseline_500/model_499.pt"
+  }
+]
