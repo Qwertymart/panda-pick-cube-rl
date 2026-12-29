@@ -1,0 +1,6 @@
+name,num_envs,iterations,seconds,train_reward,evaluation_reward,sr,grasps,mean_distance_m,checkpoint
+baseline_short,4096,200,1012,678.45,694.1604,0,0,0.3680,model_199.pt
+scale_100,4096,100,597,571.59,629.5105,0,0,0.3683,model_99.pt
+box_target_retry,4096,200,1024,656.65,415.9566,0,0,0.3641,model_199.pt
+qpos_strong,4096,200,911,4501.68,106.6248,0,0,0.3680,model_199.pt
+gripper_box_8,4096,200,1030,1105.64,617.3150,0,0,0.3408,model_199.pt
